@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "toodoo-app",
-    "slug": "toodoo-app",
+    "name": "TooDoo",
+    "slug": "toodoo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
